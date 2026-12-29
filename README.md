@@ -56,7 +56,9 @@ O Projeto Enxame está sendo concebido para ambientes autorizados e cargas de tr
 
 ## Empresa
 
-**Os Mano Sistemas**
+**Nome fantasia:** Os Mano Sistemas  
+**Razão social:** O T DE BRITO CONSULTORIA E SERVIÇOS  
+**CNPJ:** 66.179.269/0001-95  
 
 Projeto Enxame — plataforma distribuída de computação e inteligência artificial.
 
