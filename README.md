@@ -24,6 +24,9 @@ A proposta é permitir que computadores participantes contribuam com capacidade 
 - [Arquitetura conceitual](arquitetura.md)
 - [Roadmap](roadmap.md)
 - [Estado atual](estado-atual.md)
+- [Sobre a Os Mano Sistemas](sobre.md)
+- [Perguntas frequentes](faq.md)
+- [Status público](status.md)
 
 ## Como a plataforma deve funcionar
 
